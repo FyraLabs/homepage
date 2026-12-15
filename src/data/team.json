@@ -105,33 +105,21 @@
     ]
   },
   {
-    "name": "Pornpipat \"Cappy\" Popum",
-    "username": "cappy",
-    "title": "Chief Information Officer",
-    "discordID": "254542844197470209",
+    "name": "Jonah",
+    "username": "jonah",
+    "title": "Chief of Staff to Owen Zimmerman",
+    "discordID": "736985705905127494",
     "socials": [
       {
         "type": "github",
-        "link": "https://github.com/korewaChino"
-      },
-      {
-        "type": "twitter",
-        "link": "https://twitter.com/CappyIshihara"
-      },
-      {
-        "type": "website",
-        "link": "https://cappuchino.xyz/"
-      },
-      {
-        "type": "mastodon",
-        "link": "https://ordinary.cafe/@korewaChino"
+        "link": "https://github.com/Its-J"
       }
     ]
   },
   {
     "name": "Mado",
     "username": "mado",
-    "title": "VP of DevOps",
+    "title": "Staff Engineer",
     "discordID": "653086042752286730",
     "socials": [
       {
@@ -147,7 +135,7 @@
   {
       "name": "Gilver",
     "username": "roachy",
-    "title": "DevOps Engineer",
+    "title": "Staff Engineer",
     "discordID": "385363283542278144",
     "socials": [
       {
@@ -163,7 +151,7 @@
   {
     "name": "Riley",
     "username": "riley",
-    "title": "Software Engineer",
+    "title": "Staff Engineer",
     "discordID": "201689865606266880",
     "socials": [
       {
@@ -177,117 +165,9 @@
     ]
   },
   {
-    "name": "Jonah",
-    "username": "jonah",
-    "title": "Operations Advisor",
-    "discordID": "736985705905127494",
-    "socials": [
-      {
-        "type": "github",
-        "link": "https://github.com/Its-J"
-      }
-    ]
-  },
-  {
-    "name": "Trobo",
-    "username": "trobo",
-    "title": "Web Developer",
-    "discordID": "540898474288480256",
-    "socials": [
-      {
-        "type": "github",
-        "link": "https://github.com/trobonox"
-      },
-      {
-        "type": "website",
-        "link": "https://trobo.dev"
-      }
-    ]
-  },
-  {
-    "name": "Raboneko",
-    "username": "raboneko",
-    "title": "AI Assistant Neko",
-    "discordID": "1001696289324539934",
-    "socials": [
-      {
-        "type": "github",
-        "link": "https://github.com/raboneko"
-      }
-    ]
-  },
-  {
-    "name": "Mo 森",
-    "username": "mo",
-    "title": "Kernel Developer",
-    "discordID": "476203781139202058",
-    "socials": [
-      {
-        "type": "github",
-        "link": "https://github.com/rmnscnce"
-      },
-      {
-        "type": "website",
-        "link": "https://me.pjm.my.id/"
-      }
-    ]
-  },
-  {
-    "name": "Aikoyori",
-    "username": "aikoyori",
-    "title": "Artist in Residence",
-    "discordID": "254214302653743104",
-    "socials": [
-      {
-        "type": "github",
-        "link": "https://github.com/Aikoyori"
-      },
-      {
-        "type": "twitter",
-        "link": "https://twitter.com/Aikoyori"
-      },
-      {
-        "type": "website",
-        "link": "https://aikoyori.xyz/"
-      }
-    ]
-  },
-  {
-    "name": "mtr",
-    "title": "Artist in Residence",
-    "username": "mtr",
-    "discordID": "604075087292923943",
-    "socials": [
-      {
-        "type": "website",
-        "link": "https://abtmtr.link/"
-      },
-      {
-        "type": "mastodon",
-        "link": "https://local.abtmtr.link/mtr"
-      }
-    ]
-  },
-  {
-    "name": "Matteo",
-    "username": "matteo",
-    "title": "Developer",
-    "discordID": "933697808152801311",
-    "socials": [
-      {
-        "type": "github",
-        "link": "https://github.com/matteodev8"
-      },
-      {
-        "type": "twitter",
-        "link": "https://twitter.com/_matteodev"
-      }
-    ]
-  },
-  {
     "name": "Cypress Reed",
     "username": "cypress",
-    "title": "Hardware and Backend Engineer",
+    "title": "Staff Engineer",
     "discordID": "138691043024568320",
     "socials": [
       {
@@ -311,5 +191,53 @@
         "link": "https://github.com/TheHeroBrine422"
       }
     ]
-  }
+  },
+{
+  "name": "Addison LeClair",
+  "username": "addison",
+  "title": "Staff Engineer",
+  "discordID": "476641014841475084",
+  "socials": [
+    {
+      "type": "github",
+      "link": "https://github.com/addidotlol"
+    }
+  ]
+},
+{
+  "name": "Trobo",
+  "username": "trobo",
+  "title": "Staff Engineer",
+  "discordID": "540898474288480256",
+  "socials": [
+    {
+      "type": "github",
+      "link": "https://github.com/trobonox"
+    },
+    {
+      "type": "website",
+      "link": "https://trobo.dev"
+    }
+  ]
+},
+{
+  "name": "Aikoyori",
+  "username": "aikoyori",
+  "title": "Artist in Residence",
+  "discordID": "254214302653743104",
+  "socials": [
+    {
+      "type": "github",
+      "link": "https://github.com/Aikoyori"
+    },
+    {
+      "type": "twitter",
+      "link": "https://twitter.com/Aikoyori"
+    },
+    {
+      "type": "website",
+      "link": "https://aikoyori.xyz/"
+    }
+  ]
+}
 ]
