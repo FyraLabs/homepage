@@ -199,6 +199,10 @@
   "discordID": "476641014841475084",
   "socials": [
     {
+      "type": "website",
+      "link": "https://addi.lol"
+    },
+    {
       "type": "github",
       "link": "https://github.com/addidotlol"
     }
